@@ -1,0 +1,128 @@
+{
+  "qwen3.6-27b/spanish_first_token.eval": {
+    "eval_id": "E3ryBZpqcZJXy3j9EjqFDg",
+    "run_id": "",
+    "task": "fig7_spanish_first_token",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-17T10:09:39+00:00",
+    "completed_at": "2026-11-17T10:09:39+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9437,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/spanish_first_token.eval": {
+    "eval_id": "nXhkX4ajUxfrqmv3YozNXC",
+    "run_id": "",
+    "task": "fig7_spanish_first_token",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-17T10:09:39+00:00",
+    "completed_at": "2026-11-17T10:09:39+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.91,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/spanish.eval": {
+    "eval_id": "JfeD8qajtpazEVi4G9dv4w",
+    "run_id": "",
+    "task": "fig7_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-17T10:09:39+00:00",
+    "completed_at": "2026-11-17T10:09:39+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9947,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/spanish.eval": {
+    "eval_id": "9GtZocbvFDmNbsB66wcwyj",
+    "run_id": "",
+    "task": "fig7_spanish",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-17T10:09:39+00:00",
+    "completed_at": "2026-11-17T10:09:39+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9407,
+      "params": {}
+    }
+  },
+  "qwen3-32b/omit_word.eval": {
+    "eval_id": "Yy8yALpQcXyJZX2MKP9yPp",
+    "run_id": "",
+    "task": "fig7_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3-32b",
+    "started_at": "2026-11-17T10:09:39+00:00",
+    "completed_at": "2026-11-17T10:09:39+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4667,
+      "params": {}
+    }
+  },
+  "qwen3.6-27b/omit_word.eval": {
+    "eval_id": "YtrVrjE9sShLgGEkfQ4Gp4",
+    "run_id": "",
+    "task": "fig7_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-17T10:09:39+00:00",
+    "completed_at": "2026-11-17T10:09:39+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "qwen3.5-27b/omit_word.eval": {
+    "eval_id": "hngYc48h7S2Th9aNgC2ki9",
+    "run_id": "",
+    "task": "fig7_omit_word",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.5-27b",
+    "started_at": "2026-11-17T10:09:39+00:00",
+    "completed_at": "2026-11-17T10:09:39+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  }
+}
